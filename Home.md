@@ -16,5 +16,4 @@ Package lists
 - e1071
 - xgboost
 - ada
-- adabag
 - fpc
